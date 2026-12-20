@@ -49,7 +49,7 @@ Anything else gets the same plain 404 as a missing file. Tested payloads include
 mvn -o clean package
 ```
 
-Upload `target/cached-app-resource-1.0.0.jar` in Settings > Manage Plugins.
+Upload `target/cached-app-resource-9.0.0.jar` in Settings > Manage Plugins.
 
 `-o` builds offline from your local Maven repository; drop it on the first build so Maven can fetch `wflow-core` from the Joget repository.
 

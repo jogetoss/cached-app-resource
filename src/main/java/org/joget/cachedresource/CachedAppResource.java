@@ -91,7 +91,7 @@ public class CachedAppResource extends ExtDefaultPlugin implements PluginWebSupp
 
     @Override
     public String getVersion() {
-        return "1.0.0";
+        return "9.0.0";
     }
 
     @Override
